@@ -1,0 +1,13 @@
+# Compilación y datos (se regeneran con cmake y ./get_dataset.sh)
+build/
+build-*/
+*.o
+cv
+cv_seq
+*-ubyte
+*.gz
+# Sistema / editores
+.vscode/
+.idea/
+*~
+.DS_Store
